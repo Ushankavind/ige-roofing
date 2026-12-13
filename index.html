@@ -1,0 +1,1796 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IGE Construction &amp; Roofing | State Certified Roofing Contractor — Miami &amp; Hialeah, FL</title>
+  <meta name="description" content="IGE Construction &amp; Roofing (IGE Construction Inc.) — Family-owned, Florida State Certified Roofing Contractor since 2014. Residential &amp; commercial roofing in Hialeah, Miami, Coral Gables &amp; South Florida. 5.0★ rated with 167+ reviews." />
+
+  <!-- Google Fonts: Plus Jakarta Sans & DM Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: '#0D0D0D',
+            elevated: '#262626',
+            accent: '#2BD47D',
+            'accent-light': '#34F491',
+            'accent-deep': '#115532',
+            'accent-abyss': '#082B19',
+            'page-light': '#FAFAFA',
+            'section-light': '#EDEDED',
+            'body-dark': '#D9D9D9',
+            'muted-light': '#4D4D4D',
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            mono: ['"DM Mono"', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      --ink: #0D0D0D;
+      --elevated: #262626;
+      --accent: #2BD47D;
+      --accent-light: #34F491;
+      --accent-deep: #115532;
+      --accent-abyss: #082B19;
+      --page-light: #FAFAFA;
+      --section-light: #EDEDED;
+      --body-dark: #D9D9D9;
+      --muted-light: #4D4D4D;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background-color: var(--page-light);
+      color: var(--ink);
+      overflow-x: hidden;
+    }
+
+    body {
+      margin: 0;
+      overflow-x: hidden;
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Accessible Focus Rings */
+    :focus-visible {
+      outline: 2px solid #2BD47D;
+      outline-offset: 3px;
+    }
+
+    /* Typography Scale */
+    .h1-hero {
+      font-size: 40px;
+      font-weight: 500;
+      letter-spacing: -0.04em;
+      line-height: 1.05;
+    }
+    @media (min-width: 768px) {
+      .h1-hero {
+        font-size: 56px;
+      }
+    }
+    @media (min-width: 1024px) {
+      .h1-hero {
+        font-size: 72px;
+      }
+    }
+
+    .h2-section {
+      font-size: 32px;
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      line-height: 1.12;
+    }
+    @media (min-width: 768px) {
+      .h2-section {
+        font-size: 40px;
+      }
+    }
+
+    .micro-label {
+      font-family: 'DM Mono', monospace;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 500;
+    }
+
+    /* Section Spacing */
+    .section-pad {
+      padding-top: 80px;
+      padding-bottom: 80px;
+    }
+    @media (min-width: 1024px) {
+      .section-pad {
+        padding-top: 128px;
+        padding-bottom: 128px;
+      }
+    }
+
+    .container-max {
+      max-width: 1240px;
+      margin-left: auto;
+      margin-right: auto;
+      padding-left: 20px;
+      padding-right: 20px;
+    }
+    @media (min-width: 768px) {
+      .container-max {
+        padding-left: 32px;
+        padding-right: 32px;
+      }
+    }
+
+    /* Eyebrow Pill (10px radius exception) */
+    .eyebrow-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: #EDEDED;
+      color: #0D0D0D;
+      padding: 6px 12px;
+      border-radius: 10px;
+      font-family: 'DM Mono', monospace;
+      font-size: 12px;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .eyebrow-pill-dot {
+      width: 6px;
+      height: 6px;
+      background-color: #0D0D0D;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    /* Split Action Buttons (0px sharp corners, attached square arrow tile, color swap on hover) */
+    .btn-split {
+      display: inline-flex;
+      align-items: stretch;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      padding: 0;
+      background: transparent;
+      border-radius: 0;
+      font-weight: 600;
+      font-size: 15px;
+      line-height: 1;
+      transition: transform 0.2s ease;
+    }
+    .btn-split-label {
+      display: inline-flex;
+      align-items: center;
+      padding: 15px 22px;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+    .btn-split-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 46px;
+      font-size: 18px;
+      font-weight: 600;
+      transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+    }
+
+    /* Green Primary Split Button */
+    .btn-split-green .btn-split-label {
+      background-color: #2BD47D;
+      color: #0D0D0D;
+    }
+    .btn-split-green .btn-split-icon {
+      background-color: #0D0D0D;
+      color: #2BD47D;
+      border: 1px solid #2BD47D;
+    }
+    .btn-split-green:hover .btn-split-label {
+      background-color: #0D0D0D;
+      color: #2BD47D;
+    }
+    .btn-split-green:hover .btn-split-icon {
+      background-color: #2BD47D;
+      color: #0D0D0D;
+    }
+
+    /* Black Split Button */
+    .btn-split-black .btn-split-label {
+      background-color: #0D0D0D;
+      color: #FAFAFA;
+    }
+    .btn-split-black .btn-split-icon {
+      background-color: #2BD47D;
+      color: #0D0D0D;
+    }
+    .btn-split-black:hover .btn-split-label {
+      background-color: #2BD47D;
+      color: #0D0D0D;
+    }
+    .btn-split-black:hover .btn-split-icon {
+      background-color: #0D0D0D;
+      color: #FAFAFA;
+    }
+
+    /* Frosted Secondary Split Button */
+    .btn-split-frosted .btn-split-label {
+      background-color: rgba(255, 255, 255, 0.1);
+      color: #FAFAFA;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-right: none;
+      backdrop-filter: blur(8px);
+    }
+    .btn-split-frosted .btn-split-icon {
+      background-color: rgba(250, 250, 250, 0.92);
+      color: #0D0D0D;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+    .btn-split-frosted:hover .btn-split-label {
+      background-color: #FAFAFA;
+      color: #0D0D0D;
+    }
+    .btn-split-frosted:hover .btn-split-icon {
+      background-color: #0D0D0D;
+      color: #2BD47D;
+    }
+
+    .btn-split-sm .btn-split-label {
+      padding: 11px 16px;
+      font-size: 14px;
+    }
+    .btn-split-sm .btn-split-icon {
+      width: 38px;
+      font-size: 15px;
+    }
+
+    /* Scroll Reveal Animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Hero Pulse Dot */
+    @keyframes pulseDot {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(43, 212, 125, 0.7); }
+      50% { box-shadow: 0 0 0 6px rgba(43, 212, 125, 0); }
+    }
+    .glow-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 9999px;
+      background-color: #2BD47D;
+      animation: pulseDot 2s infinite;
+    }
+
+    /* Infinite Marquee */
+    @keyframes marqueeLeft {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    @keyframes marqueeRight {
+      0% { transform: translateX(-50%); }
+      100% { transform: translateX(0); }
+    }
+    .marquee-track-left {
+      display: flex;
+      width: max-content;
+      animation: marqueeLeft 34s linear infinite;
+    }
+    .marquee-track-right {
+      display: flex;
+      width: max-content;
+      animation: marqueeRight 38s linear infinite;
+    }
+    .marquee-wrapper:hover .marquee-track-left,
+    .marquee-wrapper:hover .marquee-track-right {
+      animation-play-state: paused;
+    }
+
+    /* Services Image Zoom */
+    .service-card-img {
+      transition: transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .service-card:hover .service-card-img {
+      transform: scale(1.05);
+    }
+
+    /* Bento Green Gradient & Striped Gradient */
+    .bento-green-grad {
+      background: linear-gradient(145deg, #082B19 0%, #115532 35%, #2BD47D 82%, #34F491 100%);
+    }
+    .bento-striped-green {
+      background-color: #0D0D0D;
+      background-image: repeating-linear-gradient(
+        -55deg,
+        rgba(43, 212, 125, 0.14) 0px,
+        rgba(43, 212, 125, 0.14) 2px,
+        transparent 2px,
+        transparent 14px
+      );
+      mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 75%);
+      -webkit-mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 75%);
+    }
+
+    /* FAQ Accordion */
+    .faq-answer {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.32s ease;
+    }
+    .faq-item[data-open="true"] .faq-answer {
+      grid-template-rows: 1fr;
+    }
+    .faq-answer-inner {
+      overflow: hidden;
+    }
+    .faq-plus {
+      transition: transform 0.28s ease, color 0.28s ease;
+    }
+    .faq-item[data-open="true"] .faq-plus {
+      transform: rotate(45deg);
+      color: #2BD47D;
+    }
+
+    /* Mobile Nav Collapse at 900px */
+    .desktop-nav {
+      display: none;
+    }
+    .mobile-toggle {
+      display: inline-flex;
+    }
+    @media (min-width: 900px) {
+      .desktop-nav {
+        display: flex;
+      }
+      .mobile-toggle {
+        display: none;
+      }
+    }
+
+    /* Reduced Motion */
+    @media (prefers-reduced-motion: reduce) {
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+      .marquee-track-left,
+      .marquee-track-right,
+      .glow-dot {
+        animation: none !important;
+      }
+      .service-card-img,
+      .faq-answer,
+      .faq-plus,
+      .btn-split-label,
+      .btn-split-icon {
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-page-light text-ink selection:bg-accent selection:text-ink">
+
+  <!-- Sticky Navbar -->
+  <header class="sticky top-0 z-50 bg-page-light/95 backdrop-blur-sm border-b border-ink/10">
+    <div class="container-max h-20 flex items-center justify-between gap-6">
+      <!-- Left: Wordmark -->
+      <a href="#top" class="text-xl md:text-2xl font-bold tracking-tight text-ink no-underline flex items-center gap-0.5" aria-label="IGE Construction & Roofing Home">
+        <span>ige roofing</span><span class="text-accent">©</span>
+      </a>
+
+      <!-- Centre: Desktop Nav -->
+      <nav class="desktop-nav items-center gap-8 text-[15px] font-medium text-ink" aria-label="Primary Navigation">
+        <a href="#about" class="hover:text-accent transition-colors">About</a>
+        <a href="#services" class="hover:text-accent transition-colors">Services</a>
+        <a href="#reviews" class="hover:text-accent transition-colors">Reviews</a>
+        <a href="#faq" class="hover:text-accent transition-colors">FAQ</a>
+        <a href="#contact" class="hover:text-accent transition-colors">Contact</a>
+      </nav>
+
+      <!-- Right: CTA + Mobile Hamburger -->
+      <div class="flex items-center gap-3">
+        <a href="#contact" class="btn-split btn-split-green btn-split-sm hidden sm:inline-flex">
+          <span class="btn-split-label">Free Inspection</span>
+          <span class="btn-split-icon" aria-hidden="true">↗</span>
+        </a>
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          class="mobile-toggle items-center justify-center w-11 h-11 border border-ink/20 bg-page-light text-ink hover:bg-ink hover:text-page-light transition-colors"
+          aria-expanded="false"
+          aria-controls="mobile-menu-panel"
+          aria-label="Toggle navigation menu"
+        >
+          <svg id="hamburger-icon" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="square" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Slide-Down Panel -->
+    <div id="mobile-menu-panel" class="hidden border-t border-ink/10 bg-page-light">
+      <nav class="container-max py-6 flex flex-col gap-4 text-base font-semibold" aria-label="Mobile Navigation">
+        <a href="#about" class="mobile-nav-link py-2 border-b border-ink/10 hover:text-accent">About</a>
+        <a href="#services" class="mobile-nav-link py-2 border-b border-ink/10 hover:text-accent">Services</a>
+        <a href="#reviews" class="mobile-nav-link py-2 border-b border-ink/10 hover:text-accent">Reviews</a>
+        <a href="#faq" class="mobile-nav-link py-2 border-b border-ink/10 hover:text-accent">FAQ</a>
+        <a href="#contact" class="mobile-nav-link py-2 border-b border-ink/10 hover:text-accent">Contact</a>
+        <div class="pt-2">
+          <a href="#contact" class="mobile-nav-link btn-split btn-split-green w-full justify-between">
+            <span class="btn-split-label flex-1">Free Inspection</span>
+            <span class="btn-split-icon" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 1. HERO SECTION -->
+    <section class="relative min-h-[90vh] flex flex-col justify-between bg-ink text-page-light overflow-hidden">
+      <!-- Background Photo -->
+      <img
+        src="https://images.unsplash.com/photo-1635424709845-3a85ad5e1f5e?auto=format&fit=crop&w=2000&q=80"
+        alt="Certified roofing crew working on a residential roof under a bright blue sky"
+        class="absolute inset-0 w-full h-full object-cover object-center"
+      />
+      <!-- Gradient Scrim -->
+      <div
+        class="absolute inset-0"
+        style="background: linear-gradient(90deg, rgba(13,13,13,0.92) 0%, rgba(13,13,13,0.78) 52%, rgba(13,13,13,0.35) 100%);"
+        aria-hidden="true"
+      ></div>
+
+      <!-- Hero Content -->
+      <div class="relative z-10 container-max w-full pt-16 pb-12 lg:pt-24 lg:pb-16 flex-1 flex items-center">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center w-full">
+          <!-- Left Column -->
+          <div class="lg:col-span-7 space-y-7">
+            <!-- Dark Pill Badge -->
+            <div class="inline-flex items-center gap-3 bg-ink/85 border border-white/15 px-4 py-2 rounded-[10px]">
+              <span class="glow-dot" aria-hidden="true"></span>
+              <span class="micro-label text-page-light">FREE ROOF INSPECTIONS • MIAMI-DADE &amp; BROWARD</span>
+            </div>
+
+            <!-- 3-Line Headline -->
+            <h1 class="h1-hero text-page-light max-w-3xl">
+              Protecting South Florida Homes From The Top Down.
+            </h1>
+
+            <!-- Supporting Paragraph -->
+            <p class="text-base md:text-lg text-body-dark max-w-xl leading-relaxed">
+              Family-owned and state-certified since 2014. From hurricane-grade tile replacements in Coral Gables to commercial waterproofing in Hialeah, we deliver inspections passed with flying colors.
+            </p>
+
+            <!-- CTAs -->
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="tel:+17866060635" class="btn-split btn-split-green">
+                <span class="btn-split-label">Call or WhatsApp (786) 606-0635</span>
+                <span class="btn-split-icon" aria-hidden="true">↗</span>
+              </a>
+              <a href="#contact" class="btn-split btn-split-frosted">
+                <span class="btn-split-label">Request Quote</span>
+                <span class="btn-split-icon" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: 3 Stacked Frosted-Glass Cards -->
+          <div class="lg:col-span-5 space-y-4">
+            <!-- Card 1 -->
+            <div class="p-5 md:p-6 backdrop-blur-md border border-white/12" style="background: rgba(13,13,13,0.55);">
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 bg-accent/15 border border-accent/40 flex items-center justify-center shrink-0 text-accent">
+                  <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z" />
+                  </svg>
+                </div>
+                <div>
+                  <h2 class="text-lg font-semibold text-page-light">5.0★ Google Rated</h2>
+                  <p class="text-sm text-body-dark mt-1">167+ verified 5-star reviews from Miami-Dade &amp; Broward homeowners.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="p-5 md:p-6 backdrop-blur-md border border-white/12" style="background: rgba(13,13,13,0.55);">
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 bg-accent/15 border border-accent/40 flex items-center justify-center shrink-0 text-accent">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="square" d="M12 3l8 4v5c0 5-3.5 9.2-8 10-4.5-.8-8-5-8-10V7l8-4z" />
+                    <path stroke-linecap="square" d="M9 12l2 2 4-4" />
+                  </svg>
+                </div>
+                <div>
+                  <h2 class="text-lg font-semibold text-page-light">Hurricane &amp; Storm Ready</h2>
+                  <p class="text-sm text-body-dark mt-1">High-velocity hurricane zone (HVHZ) compliant tear-offs, dry-ins &amp; repairs.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="p-5 md:p-6 backdrop-blur-md border border-white/12" style="background: rgba(13,13,13,0.55);">
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 bg-accent/15 border border-accent/40 flex items-center justify-center shrink-0 text-accent">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="2" y="5" width="20" height="14" stroke-linecap="square" />
+                    <path d="M2 10h20" />
+                  </svg>
+                </div>
+                <div>
+                  <h2 class="text-lg font-semibold text-page-light">Flexible Financing</h2>
+                  <p class="text-sm text-body-dark mt-1">Residential &amp; commercial roofing financing options available. Hablamos Español.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Edge: Infinite Horizontal Marquee of Badges -->
+      <div class="relative z-10 border-t border-white/10 bg-ink/70 backdrop-blur-sm py-4 overflow-hidden marquee-wrapper">
+        <div class="marquee-track-left items-center gap-12 whitespace-nowrap text-white/30 font-mono text-xs tracking-[0.14em] uppercase">
+          <span class="px-4">POLYGLASS PREFERRED</span>
+          <span class="text-accent/40">■</span>
+          <span class="px-4">MIAMI-DADE APPROVED</span>
+          <span class="text-accent/40">■</span>
+          <span class="px-4">FLORIDA STATE CERTIFIED</span>
+          <span class="text-accent/40">■</span>
+          <span class="px-4">FORTIFIED ROOF SYSTEMS</span>
+          <span class="text-accent/40">■</span>
+          <span class="px-4">OWENS CORNING</span>
+          <span class="text-accent/40">■</span>
+          <span class="px-4">GAF PRO</span>
+          <span class="text-accent/40">■</span>
+          <!-- Duplicate for seamless loop -->
+          <span class="px-4">POLYGLASS PREFERRED</span>
+          <span class="text-accent/40">■</span>
+          <span class="px-4">MIAMI-DADE APPROVED</span>
+          <span class="text-accent/40">■</span>
+          <span class="px-4">FLORIDA STATE CERTIFIED</span>
+          <span class="text-accent/40">■</span>
+          <span class="px-4">FORTIFIED ROOF SYSTEMS</span>
+          <span class="text-accent/40">■</span>
+          <span class="px-4">OWENS CORNING</span>
+          <span class="text-accent/40">■</span>
+          <span class="px-4">GAF PRO</span>
+          <span class="text-accent/40">■</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT SECTION -->
+    <section id="about" class="section-pad bg-page-light">
+      <div class="container-max">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+          <!-- Left: Photo + Overlaid Stat Blocks -->
+          <div class="lg:col-span-6 relative reveal">
+            <div class="relative aspect-[4/3] w-full overflow-hidden bg-ink">
+              <img
+                src="https://images.unsplash.com/photo-1792778610804-b0a6a3031432?auto=format&fit=crop&w=1200&q=80"
+                alt="South Florida Spanish-style terracotta tile roof installation under warm sunlight"
+                class="w-full h-full object-cover"
+              />
+            </div>
+
+            <!-- Overlaid Translucent Stat Blocks -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4 sm:mt-0 sm:absolute sm:bottom-5 sm:left-5 sm:right-5">
+              <div class="p-5 backdrop-blur-md border border-white/15" style="background: rgba(13,13,13,0.86);">
+                <div class="text-3xl md:text-4xl font-bold text-accent tracking-tight">
+                  <span class="count-up" data-target="12" data-suffix="+">12+</span>
+                </div>
+                <p class="text-xs md:text-sm text-body-dark mt-1.5 leading-snug">
+                  Years State-Certified in South Florida (Est. 2014)
+                </p>
+              </div>
+              <div class="p-5 backdrop-blur-md border border-white/15" style="background: rgba(13,13,13,0.86);">
+                <div class="text-3xl md:text-4xl font-bold text-accent tracking-tight">
+                  <span class="count-up" data-target="167" data-suffix="+">167+</span>
+                </div>
+                <p class="text-xs md:text-sm text-body-dark mt-1.5 leading-snug">
+                  5.0-Star Verified Client Reviews
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Copy -->
+          <div class="lg:col-span-6 space-y-6 reveal" style="transition-delay: 100ms;">
+            <span class="eyebrow-pill">
+              <span class="eyebrow-pill-dot" aria-hidden="true"></span>
+              ABOUT
+            </span>
+            <h2 class="h2-section text-ink">
+              Built on Integrity, Communication &amp; Precision.
+            </h2>
+            <p class="text-muted-light leading-relaxed">
+              Founded in 2014, <strong class="text-ink font-semibold">IGE Construction &amp; Roofing (IGE Construction Inc.)</strong> is led hands-on by Primary License Holder <strong class="text-ink font-semibold">Elier Gonzalez</strong> and <strong class="text-ink font-semibold">Yadira</strong>. As a family-owned, Florida State Certified Roofing Contractor based in Hialeah, we treat every property like our own—with transparent pricing, spotless daily cleanups, and bilingual English &amp; Spanish support.
+            </p>
+            <p class="text-muted-light leading-relaxed">
+              Whether you need a full Spanish tile tear-off in Coral Gables, emergency storm repair in Pembroke Pines, or a Polyglass commercial flat roof in Miami, our crew handles permits, HVHZ code compliance, and municipal inspections from start to finish.
+            </p>
+            <div class="pt-2">
+              <a
+                href="https://wa.me/17866060635?text=Hello%20IGE%20Construction%20%26%20Roofing%2C%20I%20would%20like%20to%20request%20a%20free%20roof%20inspection."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-split btn-split-black"
+              >
+                <span class="btn-split-label">Message on WhatsApp</span>
+                <span class="btn-split-icon" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SERVICES SECTION -->
+    <section id="services" class="section-pad bg-section-light">
+      <div class="container-max">
+        <!-- Split Header -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end mb-12 lg:mb-16 reveal">
+          <div class="lg:col-span-7 space-y-4">
+            <span class="eyebrow-pill bg-page-light">
+              <span class="eyebrow-pill-dot" aria-hidden="true"></span>
+              SERVICES
+            </span>
+            <h2 class="h2-section text-ink">
+              Complete Residential &amp; Commercial Roofing.
+            </h2>
+          </div>
+          <div class="lg:col-span-5 space-y-5">
+            <p class="text-muted-light">
+              Engineered for South Florida heat, heavy rain, and High-Velocity Hurricane Zone (HVHZ) wind loads across Miami-Dade, Broward, and Palm Beach.
+            </p>
+            <a href="#contact" class="btn-split btn-split-black">
+              <span class="btn-split-label">Get a Free Estimate</span>
+              <span class="btn-split-icon" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- 2x2 Grid of #0D0D0D Sharp-Corner Cards -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <!-- Service 1 -->
+          <article class="service-card bg-ink text-page-light grid grid-cols-1 sm:grid-cols-12 overflow-hidden reveal">
+            <div class="sm:col-span-5 relative min-h-[220px] overflow-hidden bg-elevated">
+              <img
+                src="https://images.unsplash.com/photo-1763665814657-919dac53ea26?auto=format&fit=crop&w=900&q=80"
+                alt="Roofers installing new tile roofing on a residential property"
+                class="service-card-img w-full h-full object-cover"
+              />
+              <div class="absolute bottom-3 left-3 w-10 h-10 bg-accent/90 text-ink flex items-center justify-center backdrop-blur-sm">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="square" d="M3 10.5L12 3l9 7.5V21H3V10.5z" />
+                </svg>
+              </div>
+            </div>
+            <div class="sm:col-span-7 p-6 md:p-7 flex flex-col justify-between gap-5">
+              <div>
+                <h3 class="text-[20px] font-semibold text-page-light leading-snug">
+                  Tile &amp; Shingle Roof Replacement
+                </h3>
+                <p class="text-sm text-body-dark mt-3 leading-relaxed">
+                  Complete tear-off, rotted wood deck replacement, self-adhered underlayment dry-in, and new Spanish/concrete tile or architectural shingle installation.
+                </p>
+              </div>
+              <div class="pt-4 border-t border-white/15 flex items-center justify-between">
+                <span class="micro-label text-accent">RESIDENTIAL</span>
+                <a href="#contact" class="micro-label text-page-light hover:text-accent transition-colors">BOOK ESTIMATE ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 2 -->
+          <article class="service-card bg-ink text-page-light grid grid-cols-1 sm:grid-cols-12 overflow-hidden reveal" style="transition-delay: 80ms;">
+            <div class="sm:col-span-5 relative min-h-[220px] overflow-hidden bg-elevated">
+              <img
+                src="https://images.unsplash.com/photo-1773430272778-28c224216811?auto=format&fit=crop&w=900&q=80"
+                alt="Roofing specialists repairing storm damage under blue sky"
+                class="service-card-img w-full h-full object-cover"
+              />
+              <div class="absolute bottom-3 left-3 w-10 h-10 bg-accent/90 text-ink flex items-center justify-center backdrop-blur-sm">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="square" d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" />
+                </svg>
+              </div>
+            </div>
+            <div class="sm:col-span-7 p-6 md:p-7 flex flex-col justify-between gap-5">
+              <div>
+                <h3 class="text-[20px] font-semibold text-page-light leading-snug">
+                  Emergency Leak &amp; Storm Repair
+                </h3>
+                <p class="text-sm text-body-dark mt-3 leading-relaxed">
+                  Rapid leak detection, hurricane wind damage restoration, flashing repair, and preventative maintenance across Miami-Dade and Broward.
+                </p>
+              </div>
+              <div class="pt-4 border-t border-white/15 flex items-center justify-between">
+                <span class="micro-label text-accent">STORM DAMAGE</span>
+                <a href="#contact" class="micro-label text-page-light hover:text-accent transition-colors">BOOK ESTIMATE ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 3 -->
+          <article class="service-card bg-ink text-page-light grid grid-cols-1 sm:grid-cols-12 overflow-hidden reveal" style="transition-delay: 140ms;">
+            <div class="sm:col-span-5 relative min-h-[220px] overflow-hidden bg-elevated">
+              <img
+                src="https://images.unsplash.com/photo-1793779341997-8edc2b9d0c15?auto=format&fit=crop&w=900&q=80"
+                alt="Commercial flat roof building with waterproof membrane system"
+                class="service-card-img w-full h-full object-cover"
+              />
+              <div class="absolute bottom-3 left-3 w-10 h-10 bg-accent/90 text-ink flex items-center justify-center backdrop-blur-sm">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="square" d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-4h6v4" />
+                </svg>
+              </div>
+            </div>
+            <div class="sm:col-span-7 p-6 md:p-7 flex flex-col justify-between gap-5">
+              <div>
+                <h3 class="text-[20px] font-semibold text-page-light leading-snug">
+                  Commercial Flat &amp; TPO/PVC Roofing
+                </h3>
+                <p class="text-sm text-body-dark mt-3 leading-relaxed">
+                  Polyglass preferred waterproofing systems, single-ply PVC/TPO membranes, modified bitumen, and elastomeric coatings for warehouses and commercial buildings.
+                </p>
+              </div>
+              <div class="pt-4 border-t border-white/15 flex items-center justify-between">
+                <span class="micro-label text-accent">COMMERCIAL</span>
+                <a href="#contact" class="micro-label text-page-light hover:text-accent transition-colors">BOOK ESTIMATE ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 4 -->
+          <article class="service-card bg-ink text-page-light grid grid-cols-1 sm:grid-cols-12 overflow-hidden reveal" style="transition-delay: 200ms;">
+            <div class="sm:col-span-5 relative min-h-[220px] overflow-hidden bg-elevated">
+              <img
+                src="https://images.unsplash.com/photo-1726589004565-bedfba94d3a2?auto=format&fit=crop&w=900&q=80"
+                alt="Licensed roofing inspector checking roof structure and code compliance"
+                class="service-card-img w-full h-full object-cover"
+              />
+              <div class="absolute bottom-3 left-3 w-10 h-10 bg-accent/90 text-ink flex items-center justify-center backdrop-blur-sm">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="square" d="M9 5H5v16h14V5h-4M9 3h6v4H9V3zM9 13l2 2 4-4" />
+                </svg>
+              </div>
+            </div>
+            <div class="sm:col-span-7 p-6 md:p-7 flex flex-col justify-between gap-5">
+              <div>
+                <h3 class="text-[20px] font-semibold text-page-light leading-snug">
+                  Re-Roofing &amp; Code Inspections
+                </h3>
+                <p class="text-sm text-body-dark mt-3 leading-relaxed">
+                  Full HVHZ code upgrades, wind mitigation certifications, and municipal inspection management so your project passes with flying colors.
+                </p>
+              </div>
+              <div class="pt-4 border-t border-white/15 flex items-center justify-between">
+                <span class="micro-label text-accent">CERTIFIED</span>
+                <a href="#contact" class="micro-label text-page-light hover:text-accent transition-colors">BOOK ESTIMATE ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. WHY US — BENTO GRID -->
+    <section id="why-us" class="section-pad bg-page-light">
+      <div class="container-max">
+        <div class="text-center max-w-2xl mx-auto space-y-4 mb-12 lg:mb-16 reveal">
+          <span class="eyebrow-pill">
+            <span class="eyebrow-pill-dot" aria-hidden="true"></span>
+            WHY US
+          </span>
+          <h2 class="h2-section text-ink">
+            Why South Florida Homeowners Trust IGE.
+          </h2>
+        </div>
+
+        <!-- 4 Asymmetric Bento Tiles in 2 Rows -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <!-- Tile 1 (Green Gradient) -->
+          <div class="lg:col-span-5 bento-green-grad text-page-light p-8 md:p-10 relative overflow-hidden flex flex-col justify-between min-h-[320px] reveal">
+            <!-- Angled floating certificate graphic -->
+            <div class="absolute -right-6 -top-6 w-44 h-52 border-2 border-white/25 bg-ink/20 backdrop-blur-sm rotate-12 p-4 pointer-events-none" aria-hidden="true">
+              <div class="micro-label text-white/70 text-[10px]">GOOGLE VERIFIED</div>
+              <div class="w-10 h-1 bg-white/40 my-2"></div>
+              <div class="text-2xl font-bold text-white">5.0 / 5.0</div>
+              <div class="mt-3 space-y-1.5">
+                <div class="w-full h-1.5 bg-white/25"></div>
+                <div class="w-4/5 h-1.5 bg-white/25"></div>
+                <div class="w-3/5 h-1.5 bg-white/25"></div>
+              </div>
+            </div>
+
+            <div class="text-6xl md:text-7xl font-bold tracking-tight text-white relative z-10">
+              5.0★
+            </div>
+            <div class="relative z-10 mt-10">
+              <h3 class="text-2xl font-semibold text-white">167+ Perfect Reviews</h3>
+              <p class="text-white/90 text-sm md:text-base mt-2 max-w-sm">
+                Backed by verified homeowners across Miami, Hialeah, Coral Gables &amp; Pembroke Pines.
+              </p>
+            </div>
+          </div>
+
+          <!-- Tile 2 (Wide Black with Photo Left) -->
+          <div class="lg:col-span-7 bg-ink text-page-light grid grid-cols-1 md:grid-cols-12 overflow-hidden min-h-[320px] reveal" style="transition-delay: 80ms;">
+            <div class="md:col-span-5 relative min-h-[220px] bg-elevated">
+              <img
+                src="https://images.unsplash.com/photo-1634750009079-6bf7bede038b?auto=format&fit=crop&w=900&q=80"
+                alt="IGE Construction & Roofing crew standing on a residential roof"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="md:col-span-7 p-8 flex flex-col justify-between gap-6">
+              <ul class="space-y-4">
+                <li class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-accent shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M9 12l2 2 4-4" />
+                  </svg>
+                  <span class="text-base font-medium text-page-light">Florida State Certified Roofing Contractor</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-accent shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M9 12l2 2 4-4" />
+                  </svg>
+                  <span class="text-base font-medium text-page-light">Polyglass Preferred Waterproofing Installer</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-accent shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M9 12l2 2 4-4" />
+                  </svg>
+                  <span class="text-base font-medium text-page-light">Residential &amp; Commercial Financing Available</span>
+                </li>
+              </ul>
+              <div>
+                <a href="#contact" class="btn-split btn-split-green">
+                  <span class="btn-split-label">Schedule Inspection</span>
+                  <span class="btn-split-icon" aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tile 3 (Black with subtle green striped gradient from right) -->
+          <div class="lg:col-span-7 bg-ink text-page-light p-8 md:p-10 relative overflow-hidden flex flex-col justify-between min-h-[280px] reveal" style="transition-delay: 140ms;">
+            <div class="absolute inset-0 bento-striped-green pointer-events-none" aria-hidden="true"></div>
+            <div class="relative z-10 flex items-baseline gap-1">
+              <span class="text-7xl md:text-8xl font-bold tracking-tight text-white">100</span>
+              <span class="text-5xl md:text-6xl font-bold text-accent">%</span>
+            </div>
+            <p class="relative z-10 text-lg md:text-xl text-body-dark max-w-lg mt-6">
+              City Inspection Pass Rate — Even in demanding municipalities like Coral Gables.
+            </p>
+          </div>
+
+          <!-- Tile 4 (Black with Custom SVG Seal Emblem) -->
+          <div class="lg:col-span-5 bg-ink text-page-light p-8 md:p-10 flex flex-col justify-between min-h-[280px] reveal" style="transition-delay: 200ms;">
+            <div class="flex items-center justify-between">
+              <svg class="w-20 h-20 text-accent" viewBox="0 0 100 100" fill="none" aria-label="Florida State Certified Roofing Seal">
+                <circle cx="50" cy="50" r="46" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3" />
+                <circle cx="50" cy="50" r="36" stroke="currentColor" stroke-width="1.5" />
+                <path d="M50 22l18 8v16c0 12.5-7.7 23.8-18 28-10.3-4.2-18-15.5-18-28V30l18-8z" stroke="currentColor" stroke-width="2" />
+                <path d="M43 49l5 5 10-10" stroke="#FAFAFA" stroke-width="2.5" stroke-linecap="square" />
+              </svg>
+              <span class="micro-label text-accent border border-accent/30 px-2.5 py-1">EST. 2014</span>
+            </div>
+            <div class="mt-6">
+              <h3 class="text-2xl font-semibold text-page-light">Family-Owned Since 2014</h3>
+              <p class="text-sm md:text-base text-body-dark mt-2">
+                Direct communication with Elier, Yadira &amp; our dedicated crew from day one.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. REVIEWS SECTION (REAL GOOGLE REVIEWS MARQUEE) -->
+    <section id="reviews" class="section-pad bg-section-light overflow-hidden">
+      <div class="container-max">
+        <div class="text-center max-w-2xl mx-auto space-y-4 mb-14 lg:mb-20 reveal">
+          <span class="eyebrow-pill bg-page-light">
+            <span class="eyebrow-pill-dot" aria-hidden="true"></span>
+            REVIEWS
+          </span>
+          <h2 class="h2-section text-ink">
+            Rated 5.0 Stars by Your Neighbors.
+          </h2>
+        </div>
+      </div>
+
+      <!-- Rotated -3deg Dual Marquee Bleeding Off Viewport Edges -->
+      <div class="marquee-wrapper py-6 -mx-10 transform -rotate-3 space-y-6">
+        <!-- Row 1: Left -->
+        <div class="marquee-track-left gap-6">
+          <!-- Card 1 -->
+          <article class="w-[360px] md:w-[420px] shrink-0 bg-ink text-page-light p-7 border border-white/10 flex flex-col justify-between gap-5">
+            <div class="flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-accent text-ink font-bold text-sm flex items-center justify-center">CM</div>
+                <div>
+                  <div class="font-semibold text-page-light text-sm">Carlos M.</div>
+                  <div class="micro-label text-body-dark/70 text-[11px]">CORAL GABLES, FL</div>
+                </div>
+              </div>
+              <div class="text-accent text-sm tracking-widest" aria-label="5 out of 5 stars">★★★★★</div>
+            </div>
+            <p class="text-sm md:text-[15px] text-body-dark leading-relaxed">
+              “They finished our roof in a timely fashion and passed all the inspections with flying colors, even in a demanding city like Coral Gables.”
+            </p>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="w-[360px] md:w-[420px] shrink-0 bg-ink text-page-light p-7 border border-white/10 flex flex-col justify-between gap-5">
+            <div class="flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-accent text-ink font-bold text-sm flex items-center justify-center">MG</div>
+                <div>
+                  <div class="font-semibold text-page-light text-sm">Maria G.</div>
+                  <div class="micro-label text-body-dark/70 text-[11px]">HIALEAH, FL</div>
+                </div>
+              </div>
+              <div class="text-accent text-sm tracking-widest" aria-label="5 out of 5 stars">★★★★★</div>
+            </div>
+            <p class="text-sm md:text-[15px] text-body-dark leading-relaxed">
+              “They even finished everything before my birthday which was the best birthday gift I could have asked for. Thank you Elier, Yadira, and the entire IGE team!”
+            </p>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="w-[360px] md:w-[420px] shrink-0 bg-ink text-page-light p-7 border border-white/10 flex flex-col justify-between gap-5">
+            <div class="flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-accent text-ink font-bold text-sm flex items-center justify-center">RS</div>
+                <div>
+                  <div class="font-semibold text-page-light text-sm">Roberto S.</div>
+                  <div class="micro-label text-body-dark/70 text-[11px]">MIAMI, FL</div>
+                </div>
+              </div>
+              <div class="text-accent text-sm tracking-widest" aria-label="5 out of 5 stars">★★★★★</div>
+            </div>
+            <p class="text-sm md:text-[15px] text-body-dark leading-relaxed">
+              “We had an amazing experience with IGE Construction &amp; Roofing. From start to finish, the team was professional, honest, and extremely knowledgeable.”
+            </p>
+          </article>
+
+          <!-- Duplicate Row 1 for seamless loop -->
+          <article class="w-[360px] md:w-[420px] shrink-0 bg-ink text-page-light p-7 border border-white/10 flex flex-col justify-between gap-5" aria-hidden="true">
+            <div class="flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-accent text-ink font-bold text-sm flex items-center justify-center">CM</div>
+                <div>
+                  <div class="font-semibold text-page-light text-sm">Carlos M.</div>
+                  <div class="micro-label text-body-dark/70 text-[11px]">CORAL GABLES, FL</div>
+                </div>
+              </div>
+              <div class="text-accent text-sm tracking-widest">★★★★★</div>
+            </div>
+            <p class="text-sm md:text-[15px] text-body-dark leading-relaxed">
+              “They finished our roof in a timely fashion and passed all the inspections with flying colors, even in a demanding city like Coral Gables.”
+            </p>
+          </article>
+
+          <article class="w-[360px] md:w-[420px] shrink-0 bg-ink text-page-light p-7 border border-white/10 flex flex-col justify-between gap-5" aria-hidden="true">
+            <div class="flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-accent text-ink font-bold text-sm flex items-center justify-center">MG</div>
+                <div>
+                  <div class="font-semibold text-page-light text-sm">Maria G.</div>
+                  <div class="micro-label text-body-dark/70 text-[11px]">HIALEAH, FL</div>
+                </div>
+              </div>
+              <div class="text-accent text-sm tracking-widest">★★★★★</div>
+            </div>
+            <p class="text-sm md:text-[15px] text-body-dark leading-relaxed">
+              “They even finished everything before my birthday which was the best birthday gift I could have asked for. Thank you Elier, Yadira, and the entire IGE team!”
+            </p>
+          </article>
+
+          <article class="w-[360px] md:w-[420px] shrink-0 bg-ink text-page-light p-7 border border-white/10 flex flex-col justify-between gap-5" aria-hidden="true">
+            <div class="flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-accent text-ink font-bold text-sm flex items-center justify-center">RS</div>
+                <div>
+                  <div class="font-semibold text-page-light text-sm">Roberto S.</div>
+                  <div class="micro-label text-body-dark/70 text-[11px]">MIAMI, FL</div>
+                </div>
+              </div>
+              <div class="text-accent text-sm tracking-widest">★★★★★</div>
+            </div>
+            <p class="text-sm md:text-[15px] text-body-dark leading-relaxed">
+              “We had an amazing experience with IGE Construction &amp; Roofing. From start to finish, the team was professional, honest, and extremely knowledgeable.”
+            </p>
+          </article>
+        </div>
+
+        <!-- Row 2: Right -->
+        <div class="marquee-track-right gap-6">
+          <!-- Card 4 -->
+          <article class="w-[360px] md:w-[420px] shrink-0 bg-ink text-page-light p-7 border border-white/10 flex flex-col justify-between gap-5">
+            <div class="flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-accent text-ink font-bold text-sm flex items-center justify-center">ER</div>
+                <div>
+                  <div class="font-semibold text-page-light text-sm">Elena R.</div>
+                  <div class="micro-label text-body-dark/70 text-[11px]">PEMBROKE PINES, FL</div>
+                </div>
+              </div>
+              <div class="text-accent text-sm tracking-widest" aria-label="5 out of 5 stars">★★★★★</div>
+            </div>
+            <p class="text-sm md:text-[15px] text-body-dark leading-relaxed">
+              “Excelente compañía de techo IGE Construction, los mejores de Miami. Estamos muy contentos con el servicio de IGE y la calidad del techo.”
+            </p>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="w-[360px] md:w-[420px] shrink-0 bg-ink text-page-light p-7 border border-white/10 flex flex-col justify-between gap-5">
+            <div class="flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-accent text-ink font-bold text-sm flex items-center justify-center">DP</div>
+                <div>
+                  <div class="font-semibold text-page-light text-sm">David P.</div>
+                  <div class="micro-label text-body-dark/70 text-[11px]">MIAMI-DADE, FL</div>
+                </div>
+              </div>
+              <div class="text-accent text-sm tracking-widest" aria-label="5 out of 5 stars">★★★★★</div>
+            </div>
+            <p class="text-sm md:text-[15px] text-body-dark leading-relaxed">
+              “Quality work and professional staff. Referred by a friend, and from the minute they entered my house they were transparent and reliable.”
+            </p>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="w-[360px] md:w-[420px] shrink-0 bg-ink text-page-light p-7 border border-white/10 flex flex-col justify-between gap-5">
+            <div class="flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-accent text-ink font-bold text-sm flex items-center justify-center">SL</div>
+                <div>
+                  <div class="font-semibold text-page-light text-sm">Sofia L.</div>
+                  <div class="micro-label text-body-dark/70 text-[11px]">BROWARD COUNTY, FL</div>
+                </div>
+              </div>
+              <div class="text-accent text-sm tracking-widest" aria-label="5 out of 5 stars">★★★★★</div>
+            </div>
+            <p class="text-sm md:text-[15px] text-body-dark leading-relaxed">
+              “Fast tear-off and dry-in, spotless cleanup every evening, and great financing options. Highly recommend Elier and his crew.”
+            </p>
+          </article>
+
+          <!-- Duplicate Row 2 for seamless loop -->
+          <article class="w-[360px] md:w-[420px] shrink-0 bg-ink text-page-light p-7 border border-white/10 flex flex-col justify-between gap-5" aria-hidden="true">
+            <div class="flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-accent text-ink font-bold text-sm flex items-center justify-center">ER</div>
+                <div>
+                  <div class="font-semibold text-page-light text-sm">Elena R.</div>
+                  <div class="micro-label text-body-dark/70 text-[11px]">PEMBROKE PINES, FL</div>
+                </div>
+              </div>
+              <div class="text-accent text-sm tracking-widest">★★★★★</div>
+            </div>
+            <p class="text-sm md:text-[15px] text-body-dark leading-relaxed">
+              “Excelente compañía de techo IGE Construction, los mejores de Miami. Estamos muy contentos con el servicio de IGE y la calidad del techo.”
+            </p>
+          </article>
+
+          <article class="w-[360px] md:w-[420px] shrink-0 bg-ink text-page-light p-7 border border-white/10 flex flex-col justify-between gap-5" aria-hidden="true">
+            <div class="flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-accent text-ink font-bold text-sm flex items-center justify-center">DP</div>
+                <div>
+                  <div class="font-semibold text-page-light text-sm">David P.</div>
+                  <div class="micro-label text-body-dark/70 text-[11px]">MIAMI-DADE, FL</div>
+                </div>
+              </div>
+              <div class="text-accent text-sm tracking-widest">★★★★★</div>
+            </div>
+            <p class="text-sm md:text-[15px] text-body-dark leading-relaxed">
+              “Quality work and professional staff. Referred by a friend, and from the minute they entered my house they were transparent and reliable.”
+            </p>
+          </article>
+
+          <article class="w-[360px] md:w-[420px] shrink-0 bg-ink text-page-light p-7 border border-white/10 flex flex-col justify-between gap-5" aria-hidden="true">
+            <div class="flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-accent text-ink font-bold text-sm flex items-center justify-center">SL</div>
+                <div>
+                  <div class="font-semibold text-page-light text-sm">Sofia L.</div>
+                  <div class="micro-label text-body-dark/70 text-[11px]">BROWARD COUNTY, FL</div>
+                </div>
+              </div>
+              <div class="text-accent text-sm tracking-widest">★★★★★</div>
+            </div>
+            <p class="text-sm md:text-[15px] text-body-dark leading-relaxed">
+              “Fast tear-off and dry-in, spotless cleanup every evening, and great financing options. Highly recommend Elier and his crew.”
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PROJECTS & INSIGHTS (BLOG LAYOUT) -->
+    <section id="insights" class="section-pad bg-page-light">
+      <div class="container-max">
+        <!-- Header -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end mb-12 lg:mb-16 reveal">
+          <div class="lg:col-span-6 space-y-4">
+            <span class="eyebrow-pill">
+              <span class="eyebrow-pill-dot" aria-hidden="true"></span>
+              INSIGHTS
+            </span>
+            <h2 class="h2-section text-ink">
+              South Florida Roofing Guides.
+            </h2>
+          </div>
+          <div class="lg:col-span-6 space-y-5 lg:text-right flex flex-col lg:items-end">
+            <p class="text-muted-light max-w-md lg:text-right">
+              Practical field notes on HVHZ building codes, Polyglass waterproofing, and hurricane-season preparation.
+            </p>
+            <a
+              href="https://www.instagram.com/ige_construction_roofing_/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-split btn-split-black"
+            >
+              <span class="btn-split-label">View Instagram @ige_construction_roofing_</span>
+              <span class="btn-split-icon" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Asymmetric 3-Card Layout -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <!-- Featured Left Card -->
+          <article class="lg:col-span-7 bg-ink text-page-light flex flex-col justify-between overflow-hidden group reveal">
+            <div class="relative aspect-[16/10] overflow-hidden bg-elevated">
+              <img
+                src="https://images.unsplash.com/photo-1763052223171-13c613e13faa?auto=format&fit=crop&w=1200&q=80"
+                alt="Terracotta clay roof tiles arranged for hurricane-resistant South Florida installation"
+                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+              />
+            </div>
+            <div class="p-8 md:p-10 flex flex-col justify-between flex-1 gap-6">
+              <div class="space-y-4">
+                <span class="micro-label inline-block bg-elevated text-accent px-3 py-1.5">MIAMI-DADE &amp; BROWARD</span>
+                <h3 class="text-2xl md:text-[28px] font-semibold leading-tight text-page-light">
+                  How Tile Roof Tear-Off &amp; Self-Adhered Dry-In Protects Your Home During Hurricane Season
+                </h3>
+              </div>
+              <div class="pt-4 border-t border-white/15 flex items-center justify-between">
+                <span class="micro-label text-body-dark">5 MIN FIELD GUIDE</span>
+                <button
+                  type="button"
+                  data-guide="0"
+                  class="open-guide-btn micro-label text-accent hover:text-accent-light transition-colors cursor-pointer bg-transparent border-0 p-0"
+                >
+                  READ GUIDE ↗
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Right Column: 2 Stacked Cards -->
+          <div class="lg:col-span-5 flex flex-col gap-6">
+            <!-- Card 2 -->
+            <article class="bg-ink text-page-light flex-1 flex flex-col justify-between overflow-hidden group reveal" style="transition-delay: 80ms;">
+              <div class="relative h-48 overflow-hidden bg-elevated">
+                <img
+                  src="https://images.unsplash.com/photo-1790713716162-d9d5a52a11fb?auto=format&fit=crop&w=900&q=80"
+                  alt="Clean terracotta tile roof edge meeting white stucco wall in Coral Gables style"
+                  class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+              </div>
+              <div class="p-7 flex flex-col justify-between flex-1 gap-5">
+                <div class="space-y-3">
+                  <span class="micro-label inline-block bg-elevated text-accent px-3 py-1">PERMITS &amp; CODES</span>
+                  <h3 class="text-xl font-semibold leading-snug text-page-light">
+                    Passing Strict Roof Inspections in Coral Gables &amp; Hialeah: What Homeowners Need to Know
+                  </h3>
+                </div>
+                <div class="pt-3 border-t border-white/15 flex items-center justify-between">
+                  <span class="micro-label text-body-dark">4 MIN FIELD GUIDE</span>
+                  <button
+                    type="button"
+                    data-guide="1"
+                    class="open-guide-btn micro-label text-accent hover:text-accent-light transition-colors cursor-pointer bg-transparent border-0 p-0"
+                  >
+                    READ GUIDE ↗
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="bg-ink text-page-light flex-1 flex flex-col justify-between overflow-hidden group reveal" style="transition-delay: 140ms;">
+              <div class="relative h-48 overflow-hidden bg-elevated">
+                <img
+                  src="https://images.unsplash.com/photo-1783125127325-40d24bb19c87?auto=format&fit=crop&w=900&q=80"
+                  alt="Modern commercial building with flat waterproofed roof system"
+                  class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+              </div>
+              <div class="p-7 flex flex-col justify-between flex-1 gap-5">
+                <div class="space-y-3">
+                  <span class="micro-label inline-block bg-elevated text-accent px-3 py-1">COMMERCIAL</span>
+                  <h3 class="text-xl font-semibold leading-snug text-page-light">
+                    Why Polyglass Modified Bitumen &amp; PVC Membranes Outlast Traditional Flat Roofs in Florida
+                  </h3>
+                </div>
+                <div class="pt-3 border-t border-white/15 flex items-center justify-between">
+                  <span class="micro-label text-body-dark">4 MIN FIELD GUIDE</span>
+                  <button
+                    type="button"
+                    data-guide="2"
+                    class="open-guide-btn micro-label text-accent hover:text-accent-light transition-colors cursor-pointer bg-transparent border-0 p-0"
+                  >
+                    READ GUIDE ↗
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FAQ SECTION -->
+    <section id="faq" class="section-pad bg-section-light">
+      <div class="container-max">
+        <div class="text-center max-w-2xl mx-auto space-y-4 mb-12 lg:mb-16 reveal">
+          <span class="eyebrow-pill bg-page-light">
+            <span class="eyebrow-pill-dot" aria-hidden="true"></span>
+            FAQ
+          </span>
+          <h2 class="h2-section text-ink">
+            Frequently Asked Questions.
+          </h2>
+        </div>
+
+        <div class="max-w-4xl mx-auto space-y-4">
+          <!-- FAQ 1 (Open by default) -->
+          <div class="faq-item bg-ink text-page-light reveal" data-open="true">
+            <button
+              type="button"
+              class="faq-trigger w-full text-left px-6 py-6 md:px-8 md:py-7 flex items-center justify-between gap-6 cursor-pointer bg-transparent border-0 text-page-light"
+              aria-expanded="true"
+            >
+              <span class="text-lg md:text-xl font-semibold">Do you offer free roof inspections and estimates?</span>
+              <span class="faq-plus text-2xl font-mono leading-none shrink-0" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p class="px-6 pb-7 md:px-8 text-body-dark leading-relaxed border-t border-white/10 pt-5">
+                  Yes! We provide 100% free, no-obligation roof inspections and detailed estimates across Miami-Dade, Broward, and Palm Beach counties. Call or WhatsApp us at <a href="tel:+17866060635" class="text-accent underline">(786) 606-0635</a>.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="faq-item bg-ink text-page-light reveal" data-open="false" style="transition-delay: 60ms;">
+            <button
+              type="button"
+              class="faq-trigger w-full text-left px-6 py-6 md:px-8 md:py-7 flex items-center justify-between gap-6 cursor-pointer bg-transparent border-0 text-page-light"
+              aria-expanded="false"
+            >
+              <span class="text-lg md:text-xl font-semibold">Are you licensed and insured in Florida?</span>
+              <span class="faq-plus text-2xl font-mono leading-none shrink-0" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p class="px-6 pb-7 md:px-8 text-body-dark leading-relaxed border-t border-white/10 pt-5">
+                  Yes. IGE Construction Inc. is a Florida State Certified Roofing Contractor (Primary License Holder: Elier Gonzalez) and a Polyglass Preferred Contractor, fully licensed and insured for residential and commercial projects.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="faq-item bg-ink text-page-light reveal" data-open="false" style="transition-delay: 120ms;">
+            <button
+              type="button"
+              class="faq-trigger w-full text-left px-6 py-6 md:px-8 md:py-7 flex items-center justify-between gap-6 cursor-pointer bg-transparent border-0 text-page-light"
+              aria-expanded="false"
+            >
+              <span class="text-lg md:text-xl font-semibold">Do you offer financing for roof replacements?</span>
+              <span class="faq-plus text-2xl font-mono leading-none shrink-0" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p class="px-6 pb-7 md:px-8 text-body-dark leading-relaxed border-t border-white/10 pt-5">
+                  Yes, we offer flexible residential and commercial roofing financing plans so you can protect your property immediately without upfront financial strain.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="faq-item bg-ink text-page-light reveal" data-open="false" style="transition-delay: 180ms;">
+            <button
+              type="button"
+              class="faq-trigger w-full text-left px-6 py-6 md:px-8 md:py-7 flex items-center justify-between gap-6 cursor-pointer bg-transparent border-0 text-page-light"
+              aria-expanded="false"
+            >
+              <span class="text-lg md:text-xl font-semibold">Which areas in South Florida do you serve?</span>
+              <span class="faq-plus text-2xl font-mono leading-none shrink-0" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p class="px-6 pb-7 md:px-8 text-body-dark leading-relaxed border-t border-white/10 pt-5">
+                  Based in Hialeah (6270 NW 114th St), we serve all of Miami-Dade, Broward, and Palm Beach counties, including Miami, Coral Gables, Pembroke Pines, Doral, and Kendall.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. INTERACTIVE QUOTE / CONTACT BAR -->
+    <section id="contact" class="bg-ink text-page-light border-t border-white/10 pt-20 pb-14">
+      <div class="container-max">
+        <div class="bg-elevated border border-white/10 p-7 md:p-10 reveal">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end mb-8">
+            <div class="lg:col-span-7 space-y-3">
+              <span class="micro-label text-accent">FREE ESTIMATE • HABLAMOS ESPAÑOL</span>
+              <h2 class="h2-section text-page-light">Request Your Free Roof Inspection.</h2>
+            </div>
+            <div class="lg:col-span-5 lg:text-right">
+              <p class="text-sm text-body-dark">
+                Enter your details below to launch a pre-filled WhatsApp message directly to Elier &amp; Yadira at <a href="tel:+17866060635" class="text-accent font-mono">(786) 606-0635</a>.
+              </p>
+            </div>
+          </div>
+
+          <form id="quote-form" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-4 items-end">
+            <div class="lg:col-span-3">
+              <label for="q-name" class="micro-label text-body-dark block mb-2">YOUR NAME</label>
+              <input
+                id="q-name"
+                name="name"
+                type="text"
+                required
+                placeholder="e.g. Carlos Mendoza"
+                class="w-full h-12 px-4 bg-ink border border-white/20 text-page-light placeholder:text-white/35 text-sm focus:border-accent"
+              />
+            </div>
+
+            <div class="lg:col-span-3">
+              <label for="q-phone" class="micro-label text-body-dark block mb-2">PHONE / WHATSAPP</label>
+              <input
+                id="q-phone"
+                name="phone"
+                type="tel"
+                required
+                placeholder="(786) 555-0199"
+                class="w-full h-12 px-4 bg-ink border border-white/20 text-page-light placeholder:text-white/35 text-sm focus:border-accent"
+              />
+            </div>
+
+            <div class="lg:col-span-2">
+              <label for="q-city" class="micro-label text-body-dark block mb-2">CITY</label>
+              <input
+                id="q-city"
+                name="city"
+                type="text"
+                required
+                placeholder="Hialeah / Miami"
+                class="w-full h-12 px-4 bg-ink border border-white/20 text-page-light placeholder:text-white/35 text-sm focus:border-accent"
+              />
+            </div>
+
+            <div class="lg:col-span-2">
+              <label for="q-service" class="micro-label text-body-dark block mb-2">SERVICE NEEDED</label>
+              <select
+                id="q-service"
+                name="service"
+                class="w-full h-12 px-3 bg-ink border border-white/20 text-page-light text-sm focus:border-accent"
+              >
+                <option value="Tile / Shingle Replacement">Tile / Shingle Replacement</option>
+                <option value="Emergency Leak &amp; Storm Repair">Emergency Leak &amp; Storm Repair</option>
+                <option value="Commercial Flat / TPO / PVC">Commercial Flat / TPO / PVC</option>
+                <option value="Re-Roofing &amp; Code Inspection">Re-Roofing &amp; Code Inspection</option>
+              </select>
+            </div>
+
+            <div class="lg:col-span-2">
+              <button type="submit" class="btn-split btn-split-green w-full justify-between">
+                <span class="btn-split-label flex-1 justify-center">Send Request</span>
+                <span class="btn-split-icon" aria-hidden="true">↗</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. FOOTER (#0D0D0D) -->
+  <footer class="bg-ink text-page-light pt-8 pb-12">
+    <div class="container-max">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 pb-16">
+        <!-- Left: Oversized Wordmark + Tagline + Social + WhatsApp -->
+        <div class="lg:col-span-5 space-y-6">
+          <div class="text-[48px] sm:text-[64px] xl:text-[78px] font-bold tracking-tighter leading-none text-page-light flex items-center gap-2">
+            <span>ige roofing</span>
+            <span class="inline-flex items-center justify-center w-12 h-12 sm:w-16 sm:h-16 rounded-full border-[3px] border-accent text-accent text-3xl sm:text-4xl font-semibold shrink-0">©</span>
+          </div>
+          <p class="text-body-dark text-sm md:text-base max-w-md">
+            Family-Owned &amp; State Certified Roofing Contractors Serving South Florida Since 2014.
+          </p>
+          <div class="flex flex-wrap items-center gap-4 pt-1">
+            <a
+              href="https://www.instagram.com/ige_construction_roofing_/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2.5 bg-elevated border border-white/10 px-4 py-3 text-sm text-page-light hover:border-accent transition-colors"
+            >
+              <svg class="w-4 h-4 text-accent" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="4" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+              </svg>
+              <span class="font-mono text-xs">@ige_construction_roofing_</span>
+            </a>
+
+            <a
+              href="https://wa.me/17866060635?text=Hello%20IGE%20Construction%20%26%20Roofing%2C%20I%20would%20like%20to%20schedule%20a%20free%20roof%20inspection."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-split btn-split-green btn-split-sm"
+            >
+              <span class="btn-split-label">WhatsApp Us</span>
+              <span class="btn-split-icon" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Middle: Our Contact -->
+        <div class="lg:col-span-4 space-y-4">
+          <h3 class="micro-label text-accent">Our Contact</h3>
+          <div class="space-y-3">
+            <!-- Location -->
+            <div class="bg-elevated p-4 flex items-start gap-3.5 border border-white/5">
+              <svg class="w-5 h-5 text-accent shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="square" d="M12 21s-7-5.7-7-11a7 7 0 1114 0c0 5.3-7 11-7 11z" />
+                <circle cx="12" cy="10" r="2.5" />
+              </svg>
+              <div>
+                <div class="micro-label text-white/60 text-[10px]">LOCATION</div>
+                <div class="text-sm text-page-light mt-0.5">6270 NW 114th St, Hialeah, FL 33012</div>
+              </div>
+            </div>
+
+            <!-- Phone / WhatsApp -->
+            <div class="bg-elevated p-4 flex items-start gap-3.5 border border-white/5">
+              <svg class="w-5 h-5 text-accent shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="square" d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+              </svg>
+              <div>
+                <div class="micro-label text-white/60 text-[10px]">PHONE / WHATSAPP</div>
+                <div class="text-sm text-page-light mt-0.5 flex flex-wrap gap-x-2">
+                  <a href="tel:+17866060635" class="hover:text-accent transition-colors">(786) 606-0635</a>
+                  <span class="text-white/30">/</span>
+                  <a href="tel:+13059672117" class="hover:text-accent transition-colors">(305) 967-2117</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Hours -->
+            <div class="bg-elevated p-4 flex items-start gap-3.5 border border-white/5">
+              <svg class="w-5 h-5 text-accent shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3 2" />
+              </svg>
+              <div>
+                <div class="micro-label text-white/60 text-[10px]">HOURS</div>
+                <div class="text-sm text-page-light mt-0.5">Mon – Sat: 7:00 AM – 7:00 PM</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Navigation in 2 Sub-Columns -->
+        <div class="lg:col-span-3 space-y-4">
+          <h3 class="micro-label text-accent">Navigation</h3>
+          <div class="grid grid-cols-2 gap-x-6 gap-y-3 text-sm text-body-dark">
+            <a href="#top" class="hover:text-accent transition-colors">Home</a>
+            <a href="#why-us" class="hover:text-accent transition-colors">Why IGE</a>
+            <a href="#about" class="hover:text-accent transition-colors">About Us</a>
+            <a href="#reviews" class="hover:text-accent transition-colors">5.0★ Reviews</a>
+            <a href="#services" class="hover:text-accent transition-colors">Services</a>
+            <a href="#insights" class="hover:text-accent transition-colors">Roofing Guides</a>
+            <a href="#faq" class="hover:text-accent transition-colors">FAQ</a>
+            <a href="#contact" class="hover:text-accent transition-colors">Free Estimate</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="pt-8 border-t border-white/15 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-body-dark/70 font-mono">
+        <div>© 2026 IGE Construction &amp; Roofing Inc. All Rights Reserved.</div>
+        <div class="text-accent">Florida State Certified Roofing Contractor</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- In-Page Roofing Guide Modal -->
+  <div id="guide-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-ink/85 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="guide-modal-title">
+    <div class="bg-page-light text-ink max-w-2xl w-full border border-ink p-7 md:p-10 relative max-h-[90vh] overflow-y-auto">
+      <button
+        id="guide-modal-close"
+        type="button"
+        class="absolute top-5 right-5 w-10 h-10 bg-ink text-page-light hover:bg-accent hover:text-ink transition-colors flex items-center justify-center font-mono text-lg cursor-pointer border-0"
+        aria-label="Close guide"
+      >
+        ×
+      </button>
+      <span id="guide-modal-chip" class="micro-label inline-block bg-section-light text-ink px-3 py-1 mb-4"></span>
+      <h3 id="guide-modal-title" class="text-2xl md:text-3xl font-semibold text-ink leading-tight pr-10"></h3>
+      <div id="guide-modal-body" class="mt-5 space-y-4 text-muted-light text-sm md:text-base leading-relaxed"></div>
+      <div class="mt-8 pt-6 border-t border-ink/15 flex flex-wrap items-center justify-between gap-4">
+        <span class="micro-label text-ink">IGE CONSTRUCTION &amp; ROOFING • (786) 606-0635</span>
+        <a href="#contact" id="guide-modal-cta" class="btn-split btn-split-green btn-split-sm">
+          <span class="btn-split-label">Request Inspection</span>
+          <span class="btn-split-icon" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Confirmation Toast -->
+  <div id="toast" class="fixed bottom-6 right-6 z-50 hidden max-w-sm bg-ink text-page-light border border-accent p-5 shadow-2xl" role="status" aria-live="polite">
+    <div class="flex items-start gap-3">
+      <div class="w-6 h-6 bg-accent text-ink flex items-center justify-center font-bold shrink-0">✓</div>
+      <div>
+        <div class="font-semibold text-sm text-page-light">Estimate Request Ready</div>
+        <p id="toast-msg" class="text-xs text-body-dark mt-1"></p>
+        <a id="toast-wa-link" href="#" target="_blank" rel="noopener noreferrer" class="inline-block mt-2 micro-label text-accent underline">Open WhatsApp Chat ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // Mobile Menu Toggle
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobilePanel = document.getElementById('mobile-menu-panel');
+      const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+      if (mobileBtn && mobilePanel) {
+        mobileBtn.addEventListener('click', function () {
+          const isOpen = !mobilePanel.classList.contains('hidden');
+          mobilePanel.classList.toggle('hidden', isOpen);
+          mobileBtn.setAttribute('aria-expanded', String(!isOpen));
+        });
+
+        mobileLinks.forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobilePanel.classList.add('hidden');
+            mobileBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      // Scroll-Triggered Reveals (IntersectionObserver)
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const reveals = document.querySelectorAll('.reveal');
+
+      if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+        reveals.forEach(function (el) {
+          el.classList.add('is-visible');
+        });
+      } else {
+        const revealObserver = new IntersectionObserver(
+          function (entries, observer) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+        );
+        reveals.forEach(function (el) {
+          revealObserver.observe(el);
+        });
+      }
+
+      // Count-Up Numbers on Scroll
+      const countEls = document.querySelectorAll('.count-up');
+      function animateCount(el) {
+        const target = parseInt(el.getAttribute('data-target'), 10);
+        const suffix = el.getAttribute('data-suffix') || '';
+        if (isNaN(target) || prefersReducedMotion) {
+          el.textContent = target + suffix;
+          return;
+        }
+        const duration = 1100;
+        const start = performance.now();
+        function step(now) {
+          const progress = Math.min((now - start) / duration, 1);
+          const eased = 1 - Math.pow(1 - progress, 3);
+          el.textContent = Math.round(eased * target) + suffix;
+          if (progress < 1) {
+            requestAnimationFrame(step);
+          }
+        }
+        requestAnimationFrame(step);
+      }
+
+      if ('IntersectionObserver' in window && !prefersReducedMotion) {
+        const countObserver = new IntersectionObserver(
+          function (entries, observer) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                animateCount(entry.target);
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.4 }
+        );
+        countEls.forEach(function (el) {
+          countObserver.observe(el);
+        });
+      }
+
+      // FAQ Accordion
+      const faqItems = document.querySelectorAll('.faq-item');
+      faqItems.forEach(function (item) {
+        const trigger = item.querySelector('.faq-trigger');
+        if (!trigger) return;
+        trigger.addEventListener('click', function () {
+          const isOpen = item.getAttribute('data-open') === 'true';
+          item.setAttribute('data-open', String(!isOpen));
+          trigger.setAttribute('aria-expanded', String(!isOpen));
+        });
+      });
+
+      // Insights Modal Guides
+      const guides = [
+        {
+          chip: 'MIAMI-DADE & BROWARD',
+          title: 'How Tile Roof Tear-Off & Self-Adhered Dry-In Protects Your Home During Hurricane Season',
+          paragraphs: [
+            'In South Florida’s High-Velocity Hurricane Zone (HVHZ), your roof’s waterproofing defense starts beneath the Spanish or concrete tile. A complete tear-off allows our crew to inspect every square foot of plywood decking and replace any moisture-damaged sheathing before new materials go down.',
+            'We install Miami-Dade approved self-adhered underlayment dry-in systems that bond directly to the deck—forming a secondary waterproof barrier that protects your home even if high winds dislodge outer tiles.',
+            'IGE Construction & Roofing coordinates every step—from tin-tag inspections to final tile attachment—so your home meets strict Florida Building Code standards and qualifies for wind mitigation insurance credits.'
+          ]
+        },
+        {
+          chip: 'PERMITS & CODES',
+          title: 'Passing Strict Roof Inspections in Coral Gables & Hialeah: What Homeowners Need to Know',
+          paragraphs: [
+            'Municipalities like Coral Gables and Hialeah enforce rigorous permitting, structural, and aesthetic standards. Missing documentation or improper nailing patterns can stall a re-roofing project for weeks.',
+            'As a Florida State Certified Roofing Contractor led by Elier Gonzalez and Yadira, IGE manages the entire permitting lifecycle: Notice of Acceptance (NOA) product submittals, structural decking checks, in-progress dry-in inspections, and final sign-off.',
+            'Our 100% city inspection pass rate means zero surprises—just clean job sites, timely schedules, and verified compliance.'
+          ]
+        },
+        {
+          chip: 'COMMERCIAL',
+          title: 'Why Polyglass Modified Bitumen & PVC Membranes Outlast Traditional Flat Roofs in Florida',
+          paragraphs: [
+            'Flat and low-slope commercial roofs across Hialeah and Miami endure intense UV radiation, ponding water after tropical downpours, and thermal expansion.',
+            'As a Polyglass Preferred Contractor, IGE installs multi-ply modified bitumen systems, reflective elastomeric coatings, and heat-welded TPO/PVC single-ply membranes engineered to resist uplift and standing water.',
+            'Reflective white membranes also reduce rooftop heat absorption, helping commercial warehouses and retail buildings lower summer cooling loads.'
+          ]
+        }
+      ];
+
+      const modal = document.getElementById('guide-modal');
+      const modalClose = document.getElementById('guide-modal-close');
+      const modalChip = document.getElementById('guide-modal-chip');
+      const modalTitle = document.getElementById('guide-modal-title');
+      const modalBody = document.getElementById('guide-modal-body');
+      const modalCta = document.getElementById('guide-modal-cta');
+
+      function closeModal() {
+        if (!modal) return;
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+
+      document.querySelectorAll('.open-guide-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const idx = parseInt(btn.getAttribute('data-guide'), 10);
+          const g = guides[idx];
+          if (!g || !modal) return;
+          modalChip.textContent = g.chip;
+          modalTitle.textContent = g.title;
+          modalBody.innerHTML = g.paragraphs.map(function (p) {
+            return '<p>' + p + '</p>';
+          }).join('');
+          modal.classList.remove('hidden');
+          modal.classList.add('flex');
+        });
+      });
+
+      if (modalClose) modalClose.addEventListener('click', closeModal);
+      if (modalCta) modalCta.addEventListener('click', closeModal);
+      if (modal) {
+        modal.addEventListener('click', function (e) {
+          if (e.target === modal) closeModal();
+        });
+      }
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') closeModal();
+      });
+
+      // Quote Form -> WhatsApp + Toast
+      const quoteForm = document.getElementById('quote-form');
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toast-msg');
+      const toastWaLink = document.getElementById('toast-wa-link');
+      let toastTimer = null;
+
+      if (quoteForm) {
+        quoteForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const name = document.getElementById('q-name').value.trim();
+          const phone = document.getElementById('q-phone').value.trim();
+          const city = document.getElementById('q-city').value.trim();
+          const service = document.getElementById('q-service').value;
+
+          const message =
+            'Hello IGE Construction & Roofing! My name is ' + name +
+            ' (' + phone + '). I am located in ' + city +
+            ' and would like a free inspection/estimate for: ' + service + '.';
+
+          const waUrl = 'https://wa.me/17866060635?text=' + encodeURIComponent(message);
+
+          if (toast && toastMsg && toastWaLink) {
+            toastMsg.textContent = 'Thank you, ' + name + '. Your request for ' + service + ' in ' + city + ' is ready.';
+            toastWaLink.setAttribute('href', waUrl);
+            toast.classList.remove('hidden');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(function () {
+              toast.classList.add('hidden');
+            }, 9000);
+          }
+
+          window.open(waUrl, '_blank', 'noopener,noreferrer');
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
